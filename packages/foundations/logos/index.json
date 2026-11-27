@@ -1,0 +1,503 @@
+{
+  "_generated": "Generated from the Logotype page of the Neo Design System Figma library. Do not edit by hand: the next export overwrites it.",
+  "count": 54,
+  "logos": {
+    "alemana": {
+      "network": "alemana",
+      "format": "svg",
+      "file": "alemana.svg",
+      "width": 112,
+      "height": 28,
+      "sha": "ca26224655c02713"
+    },
+    "alemana-integral": {
+      "network": "alemana",
+      "site": "integral",
+      "format": "svg",
+      "file": "alemana-integral.svg",
+      "width": 73.82,
+      "height": 28,
+      "sha": "71a1ff77d9f24a30"
+    },
+    "alemana-integral-inverse": {
+      "network": "alemana",
+      "site": "integral",
+      "surface": "inverse",
+      "format": "svg",
+      "file": "alemana-integral-inverse.svg",
+      "width": 73.82,
+      "height": 28,
+      "sha": "d664ceb2c9fae430"
+    },
+    "alemana-osorno": {
+      "network": "alemana",
+      "site": "osorno",
+      "format": "svg",
+      "file": "alemana-osorno.svg",
+      "width": 58.33,
+      "height": 28,
+      "sha": "cc7aa2eab6d3142a"
+    },
+    "alemana-temuco": {
+      "network": "alemana",
+      "site": "temuco",
+      "format": "svg",
+      "file": "alemana-temuco.svg",
+      "width": 120.8,
+      "height": 28,
+      "sha": "e05ef5034b6c89d5"
+    },
+    "alemana-valdivia": {
+      "network": "alemana",
+      "site": "valdivia",
+      "format": "svg",
+      "file": "alemana-valdivia.svg",
+      "width": 121.99,
+      "height": 28,
+      "sha": "616e6e3451af3350"
+    },
+    "andes-salud-chillan": {
+      "network": "andes-salud",
+      "site": "chillan",
+      "format": "svg",
+      "file": "andes-salud-chillan.svg",
+      "width": 84.39,
+      "height": 28,
+      "sha": "8641cc3fc9510a60"
+    },
+    "andes-salud-cm-ancud": {
+      "network": "andes-salud",
+      "site": "cm-ancud",
+      "format": "png",
+      "file": "andes-salud-cm-ancud.png",
+      "width": 107.92,
+      "height": 28,
+      "scale": 3,
+      "sha": "fefec044c36e0917"
+    },
+    "andes-salud-cm-los-angeles": {
+      "network": "andes-salud",
+      "site": "cm-los-angeles",
+      "format": "png",
+      "file": "andes-salud-cm-los-angeles.png",
+      "width": 107.92,
+      "height": 28,
+      "scale": 3,
+      "sha": "8f47d1ccc1f1a4cc"
+    },
+    "andes-salud-cm-talca": {
+      "network": "andes-salud",
+      "site": "cm-talca",
+      "format": "png",
+      "file": "andes-salud-cm-talca.png",
+      "width": 107.92,
+      "height": 28,
+      "scale": 3,
+      "sha": "eabaab6e719bf8f6"
+    },
+    "andes-salud-concepcion": {
+      "network": "andes-salud",
+      "site": "concepcion",
+      "format": "svg",
+      "file": "andes-salud-concepcion.svg",
+      "width": 84.39,
+      "height": 28,
+      "sha": "516896b5f7f67a81"
+    },
+    "andes-salud-el-loa": {
+      "network": "andes-salud",
+      "site": "el-loa",
+      "format": "svg",
+      "file": "andes-salud-el-loa.svg",
+      "width": 84.39,
+      "height": 28,
+      "sha": "fcbd8481f7e94889"
+    },
+    "andes-salud-puerto-montt": {
+      "network": "andes-salud",
+      "site": "puerto-montt",
+      "format": "svg",
+      "file": "andes-salud-puerto-montt.svg",
+      "width": 84.39,
+      "height": 28,
+      "sha": "5570cb7bcd141529"
+    },
+    "bupa-antofagasta": {
+      "network": "bupa",
+      "site": "antofagasta",
+      "format": "svg",
+      "file": "bupa-antofagasta.svg",
+      "width": 120.4,
+      "height": 28,
+      "sha": "5b26d63791d0dc1e"
+    },
+    "bupa-renaca": {
+      "network": "bupa",
+      "site": "renaca",
+      "format": "svg",
+      "file": "bupa-renaca.svg",
+      "width": 120.4,
+      "height": 28,
+      "sha": "1af829e26de600b9"
+    },
+    "bupa-santiago": {
+      "network": "bupa",
+      "site": "santiago",
+      "format": "svg",
+      "file": "bupa-santiago.svg",
+      "width": 112,
+      "height": 28,
+      "sha": "5dc8f7d79d667a27"
+    },
+    "clinica-atacama": {
+      "network": null,
+      "provider": "clinica-atacama",
+      "format": "svg",
+      "file": "clinica-atacama.svg",
+      "width": 79.2,
+      "height": 28,
+      "sha": "2bafed4fe2f522df"
+    },
+    "clinica-ciudad-del-mar": {
+      "network": null,
+      "provider": "clinica-ciudad-del-mar",
+      "format": "svg",
+      "file": "clinica-ciudad-del-mar.svg",
+      "width": 161.74,
+      "height": 28,
+      "sha": "afe45d2b8863cdbe"
+    },
+    "clinica-davila": {
+      "network": null,
+      "provider": "clinica-davila",
+      "format": "svg",
+      "file": "clinica-davila.svg",
+      "width": 83.03,
+      "height": 28,
+      "sha": "ddfef3db60237777"
+    },
+    "clinica-isamedica": {
+      "network": null,
+      "provider": "clinica-isamedica",
+      "format": "svg",
+      "file": "clinica-isamedica.svg",
+      "width": 96.31,
+      "height": 28,
+      "sha": "85b0d365adf138f6"
+    },
+    "clinica-lircay": {
+      "network": null,
+      "provider": "clinica-lircay",
+      "format": "svg",
+      "file": "clinica-lircay.svg",
+      "width": 46.82,
+      "height": 28,
+      "sha": "e65b7e9a176b60d3"
+    },
+    "clinica-los-andes": {
+      "network": null,
+      "provider": "clinica-los-andes",
+      "format": "svg",
+      "file": "clinica-los-andes.svg",
+      "width": 92,
+      "height": 28,
+      "sha": "214ce0d146ea66cb"
+    },
+    "clinica-meds": {
+      "network": null,
+      "provider": "clinica-meds",
+      "format": "svg",
+      "file": "clinica-meds.svg",
+      "width": 109.88,
+      "height": 28,
+      "sha": "7f0c29e8c33cf852"
+    },
+    "clinica-portada": {
+      "network": null,
+      "provider": "clinica-portada",
+      "format": "svg",
+      "file": "clinica-portada.svg",
+      "width": 75.62,
+      "height": 28,
+      "sha": "5170b1788b0e1e97"
+    },
+    "clinica-puerto-varas": {
+      "network": null,
+      "provider": "clinica-puerto-varas",
+      "format": "svg",
+      "file": "clinica-puerto-varas.svg",
+      "width": 96.47,
+      "height": 28,
+      "sha": "42b48bd3920d652b"
+    },
+    "clinica-santa-maria": {
+      "network": null,
+      "provider": "clinica-santa-maria",
+      "format": "svg",
+      "file": "clinica-santa-maria.svg",
+      "width": 103.38,
+      "height": 28,
+      "sha": "633c0ab3ec6fe3b4"
+    },
+    "clinica-uandes": {
+      "network": null,
+      "provider": "clinica-uandes",
+      "format": "svg",
+      "file": "clinica-uandes.svg",
+      "width": 80.3,
+      "height": 40,
+      "sha": "9cf3e552df95dab2"
+    },
+    "esencial": {
+      "network": null,
+      "house": true,
+      "format": "svg",
+      "file": "esencial.svg",
+      "width": 132.76,
+      "height": 28,
+      "sha": "1ce411b6fb2c0a34"
+    },
+    "esencial-inverse": {
+      "network": null,
+      "house": true,
+      "surface": "inverse",
+      "format": "svg",
+      "file": "esencial-inverse.svg",
+      "width": 132.76,
+      "height": 28,
+      "sha": "ae7e5256adb803b0"
+    },
+    "esencial-isotype": {
+      "network": null,
+      "house": true,
+      "type": "isotype",
+      "format": "svg",
+      "file": "esencial-isotype.svg",
+      "width": 27.79,
+      "height": 28,
+      "sha": "a043739c8b85365d"
+    },
+    "esencial-isotype-inverse": {
+      "network": null,
+      "house": true,
+      "type": "isotype",
+      "surface": "inverse",
+      "format": "svg",
+      "file": "esencial-isotype-inverse.svg",
+      "width": 27.79,
+      "height": 28,
+      "sha": "567ed376a1101f46"
+    },
+    "esencial-logotype-slogan": {
+      "network": null,
+      "house": true,
+      "type": "logotype-slogan",
+      "format": "svg",
+      "file": "esencial-logotype-slogan.svg",
+      "width": 143.08,
+      "height": 28,
+      "sha": "028206429a7e701d"
+    },
+    "esencial-logotype-slogan-inverse": {
+      "network": null,
+      "house": true,
+      "type": "logotype-slogan",
+      "surface": "inverse",
+      "format": "svg",
+      "file": "esencial-logotype-slogan-inverse.svg",
+      "width": 143.08,
+      "height": 28,
+      "sha": "dc89cfd366df5970"
+    },
+    "hospital-clinico-fusat": {
+      "network": null,
+      "provider": "hospital-clinico-fusat",
+      "format": "svg",
+      "file": "hospital-clinico-fusat.svg",
+      "width": 94.84,
+      "height": 28,
+      "sha": "90239b757f04c975"
+    },
+    "hospital-clinico-uchile": {
+      "network": null,
+      "provider": "hospital-clinico-uchile",
+      "format": "svg",
+      "file": "hospital-clinico-uchile.svg",
+      "width": 140,
+      "height": 28,
+      "sha": "08a5ea3f50c830df"
+    },
+    "indisa": {
+      "network": null,
+      "provider": "indisa",
+      "format": "svg",
+      "file": "indisa.svg",
+      "width": 88.42,
+      "height": 28,
+      "sha": "4eacf1c5de0d7d95"
+    },
+    "integramedica": {
+      "network": null,
+      "provider": "integramedica",
+      "format": "svg",
+      "file": "integramedica.svg",
+      "width": 166.92,
+      "height": 28,
+      "sha": "7410e39126ca5ae8"
+    },
+    "interclinica-cordillera": {
+      "network": "interclinica",
+      "site": "cordillera",
+      "format": "svg",
+      "file": "interclinica-cordillera.svg",
+      "width": 77.27,
+      "height": 28,
+      "sha": "f6fc2c46bf653ba2"
+    },
+    "interclinica-los-carrera": {
+      "network": "interclinica",
+      "site": "los-carrera",
+      "format": "svg",
+      "file": "interclinica-los-carrera.svg",
+      "width": 77.27,
+      "height": 28,
+      "sha": "76835214aae300dc"
+    },
+    "interclinica-los-leones": {
+      "network": "interclinica",
+      "site": "los-leones",
+      "format": "svg",
+      "file": "interclinica-los-leones.svg",
+      "width": 77.27,
+      "height": 28,
+      "sha": "ac42c6686e45deb4"
+    },
+    "interclinica-san-jose": {
+      "network": "interclinica",
+      "site": "san-jose",
+      "format": "svg",
+      "file": "interclinica-san-jose.svg",
+      "width": 79.1,
+      "height": 28,
+      "sha": "14b927b07aeb186d"
+    },
+    "interclinica-tarapaca": {
+      "network": "interclinica",
+      "site": "tarapaca",
+      "format": "svg",
+      "file": "interclinica-tarapaca.svg",
+      "width": 77.27,
+      "height": 28,
+      "sha": "219e3ce57ca30483"
+    },
+    "interclinica-vina-del-mar": {
+      "network": "interclinica",
+      "site": "vina-del-mar",
+      "format": "svg",
+      "file": "interclinica-vina-del-mar.svg",
+      "width": 79.1,
+      "height": 28,
+      "sha": "26b1044b2f9e5f20"
+    },
+    "redsalud": {
+      "network": "redsalud",
+      "format": "svg",
+      "file": "redsalud.svg",
+      "width": 106.17,
+      "height": 28,
+      "sha": "2995cc74c54b2566"
+    },
+    "redsalud-elqui": {
+      "network": "redsalud",
+      "site": "elqui",
+      "format": "svg",
+      "file": "redsalud-elqui.svg",
+      "width": 97.87,
+      "height": 28,
+      "sha": "0ac4a6d5ffa8760c"
+    },
+    "redsalud-iquique": {
+      "network": "redsalud",
+      "site": "iquique",
+      "format": "svg",
+      "file": "redsalud-iquique.svg",
+      "width": 102.97,
+      "height": 28,
+      "sha": "222e31f53367c0d2"
+    },
+    "redsalud-magallanes": {
+      "network": "redsalud",
+      "site": "magallanes",
+      "format": "svg",
+      "file": "redsalud-magallanes.svg",
+      "width": 99.17,
+      "height": 28,
+      "sha": "361a7a6caaf0fe24"
+    },
+    "redsalud-mayor-temuco": {
+      "network": "redsalud",
+      "site": "mayor-temuco",
+      "format": "svg",
+      "file": "redsalud-mayor-temuco.svg",
+      "width": 105.04,
+      "height": 28,
+      "sha": "7329ed0ad0456c1e"
+    },
+    "redsalud-providencia": {
+      "network": "redsalud",
+      "site": "providencia",
+      "format": "png",
+      "file": "redsalud-providencia.png",
+      "width": 97.18,
+      "height": 28,
+      "scale": 3,
+      "sha": "01228ef7e10d6a14"
+    },
+    "redsalud-rancagua": {
+      "network": "redsalud",
+      "site": "rancagua",
+      "format": "svg",
+      "file": "redsalud-rancagua.svg",
+      "width": 106.86,
+      "height": 28,
+      "sha": "5681ffcb2130142c"
+    },
+    "redsalud-valparaiso": {
+      "network": "redsalud",
+      "site": "valparaiso",
+      "format": "svg",
+      "file": "redsalud-valparaiso.svg",
+      "width": 91.22,
+      "height": 28,
+      "sha": "9a892bcd7e4b9650"
+    },
+    "redsalud-vitacura": {
+      "network": "redsalud",
+      "site": "vitacura",
+      "format": "png",
+      "file": "redsalud-vitacura.png",
+      "width": 97.18,
+      "height": 28,
+      "scale": 3,
+      "sha": "0797621e7d9b98c2"
+    },
+    "sanatorio-aleman": {
+      "network": null,
+      "provider": "sanatorio-aleman",
+      "format": "svg",
+      "file": "sanatorio-aleman.svg",
+      "width": 86.98,
+      "height": 28,
+      "sha": "3ef07ed09fac926e"
+    },
+    "uc-christus": {
+      "network": null,
+      "provider": "uc-christus",
+      "format": "svg",
+      "file": "uc-christus.svg",
+      "width": 140,
+      "height": 28,
+      "sha": "0197faee096a6a84"
+    }
+  }
+}
